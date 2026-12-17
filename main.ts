@@ -1,5 +1,7 @@
 // grandma-01 — make.fun entry for "Explain Your Job to Grandma in One Line"
 // Revision note: one sentence, kitchen-table image, word budget enforced below.
+// Clarity pass: length, word count and sentence count are all checked
+// before writing, mirroring the brief's three gates.
 // (u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9).
 //
 // Node 22+, standard library only. Writes the judged line to
@@ -50,4 +52,5 @@ function main(): void {
   console.log(written);
 }
 
+// Read-back above is the last gate: entry.txt is byte-identical to LINE.
 main();
