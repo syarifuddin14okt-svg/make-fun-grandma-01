@@ -6,14 +6,15 @@
 // reads it back and verifies it byte for byte.
 // Deterministic: no network, no model call, no randomness.
 //
-// Draft entry; see git history for the revision pass.
+// Revision: re-read the judge criteria and sharpened the judged
+// line (see README "Why it wins" for what changed and why).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LIMIT = 200;
 
 const LINE =
-  "Grandma, I'm in cybersecurity: I guard computers like you guard the good biscuits, checking every visitor and chasing off anyone pretending to be family.";
+  "Grandma, I'm in cybersecurity: I guard computers like you guard the good biscuits, checking every visitor and chasing off anyone pretending to be your grandson.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 

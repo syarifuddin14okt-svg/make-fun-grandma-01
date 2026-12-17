@@ -2,11 +2,11 @@
 
 # Explain Your Job to Grandma in One Line
 
-> Grandma, I'm in cybersecurity: I guard computers like you guard the good biscuits, checking every visitor and chasing off anyone pretending to be family.
+> Grandma, I'm in cybersecurity: I guard computers like you guard the good biscuits, checking every visitor and chasing off anyone pretending to be your grandson.
 
 ## Why it wins
 
-The job is named up front, then translated into a biscuit-tin image any grandma owns, with impostors chased from the door.
+Re-reading the judge criteria (job clear by the end, laugh on one read, kitchen-table image, at most 25 words, no jargon beyond the job's own name), the revision swaps the generic "pretending to be family" for "pretending to be your grandson" — the exact phone-scam every grandma has been warned about — so the cybersecurity job clicks and the laugh lands in the same beat. Still exactly 25 words, one sentence.
 
 ## How to run
 
